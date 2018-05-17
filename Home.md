@@ -1,4 +1,4 @@
-欢迎来到 Mixin 百科, 内容当前尚未全部完成.
+欢迎来到 Mixin 百科, 当前尚未完成完成全部的内容.
 
 <hr />
 <img src="http://eq2.co.uk/minecraft/mixin/easy.png" align="right" alt="Easy Topics" />
