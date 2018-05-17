@@ -12,14 +12,14 @@ Reading these topics in order is designed to provide an overview of Mixin capabi
 我建议您在开始使用mixin之前读完所有的章节。
 
 <!--
-* [Introduction to Mixins - Understanding Mixin Architecture](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixins-%E4%BB%8B%E7%BB%8D---%E7%90%86%E8%A7%A3Mixins%E7%9A%84%E7%BB%93%E6%9E%84)
+* [Introduction to Mixins - Understanding Mixin Architecture](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Understanding-Mixin-Architecture)
 * [Introduction to Mixins - The Mixin Environment](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---The-Mixin-Environment)
 * [Introduction to Mixins - Obfuscation in Mixins](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Obfuscation-and-Mixins)
 * [Introduction to Mixins - Resolving Method Signature Conflicts](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Resolving-Method-Signature-Conflicts)
 * [Introduction to Mixins - Overwriting Methods](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Overwriting-Methods)
 -->
 
-* [Mixins 介绍 - 理解Mixins的结构](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Understanding-Mixin-Architecture)
+* [Mixins 介绍 - 理解Mixins的结构](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixins-%E4%BB%8B%E7%BB%8D---%E7%90%86%E8%A7%A3Mixins%E7%9A%84%E7%BB%93%E6%9E%84)
 * [Mixins 介绍 - Mixin的环境](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---The-Mixin-Environment)
 * [Mixins 介绍 - 在Mixins中混淆](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Obfuscation-and-Mixins)
 * [Mixins 介绍 - 解决方法名冲突问题](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Resolving-Method-Signature-Conflicts)
