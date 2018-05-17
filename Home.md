@@ -62,7 +62,7 @@ Once you know the basics, these topics provide information on more advanced mixi
 <!--
 These pages provide additional information and talk about the development and processes within the Mixin library itself, you should read these if you would like a deeper understanding of the "*why*" behind some of Mixin's design and architecture.
 -->
-这些文章提供了更多的信息，并且对于Mixin库本身的开发和处理进行了一些讨论，如果您想进一步地深入了解Mixin的设计和结构背后的"*为什么*",您应该阅览这些内容。
+这些文章提供了更多的信息，并且对于Mixin库本身的开发和处理进行了一些讨论，如果您想进一步地深入了解Mixin的设计和结构背后的"*为什么*"，您应该阅览这些内容。
 <!--
 * [About Hierarchy Validation in Mixins](https://github.com/Akarin-project/Mixin-wiki/wiki/About-Hierarchy-Validation-in-Mixins)
 * [PSA: Forward Compatibility Features in Mixin](https://github.com/Akarin-project/Mixin-wiki/wiki/PSA-Forward-Compatibility-Features-in-Mixin)
