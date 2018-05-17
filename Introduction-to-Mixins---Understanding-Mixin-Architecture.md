@@ -1,7 +1,11 @@
+<!--
 Before you start writing mixins, it is important to develop an understanding of the basic concepts that allow them to work. This section gives a brief introduction to these concepts. Even though you may be familiar with all of the information presented here I recommend at least skim reading the first 3 sections as they introduce the example case I will be using to demonstrate how mixins are applied, and some peculiar corners of Java and the JVM which are leveraged heavily in mixins.
-
+-->
+在您开始写使用mixins的代码之前,探索使它工作的基本概念是非常重要的。这一章节将对这些概念做一个简要的介绍，即使您对这里给出的所有信息都非常熟悉，我也建议您至少粗略阅读前面的3个章节，因为他们介绍几个示范性的案例，我将用这些章节来演示 mixins是如何被应用的，以及告诉您在使用mixins中的一些举足轻重的、关于JAVA和JVM的、散落在角落的知识。
+<!--
 _**This is not a tutorial!** This introduction is not intended as a tutorial, for more details about mixin implementation consult the mixin example code in the [examples](https://github.com/SpongePowered/SpongeCommon/tree/bleeding/src/example/java/org/spongepowered) in the Sponge repository._
-
+-->
+_**这并不是一个教程!** 这个介绍并不旨在作为一个教程,想要关于mixin是如何实现的详细信息,请参阅Sponge中minxin的示例代码 [examples](https://github.com/SpongePowered/SpongeCommon/tree/bleeding/src/example/java/org/spongepowered) in the Sponge repository._
 > **NOTE**
 > 
 > If you already have a comprehensive understanding of bytecode, name binding and frankly if you already know your INVOKESPECIAL from your INVOKEVIRTUAL, then feel free to [skip to section 4](https://github.com/SpongePowered/Mixin/wiki/Introduction-to-Mixins---Understanding-Mixin-Architecture#4-only-you-mixins-can-save-mankind) where mixins themselves are introduced.
