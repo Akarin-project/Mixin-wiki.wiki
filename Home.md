@@ -32,7 +32,9 @@ Reading these topics in order is designed to provide an overview of Mixin capabi
 <!--
 Once you know the basics, these topics provide information on more advanced mixin capabilities. You can read these topics in any order.
 -->
-当您了解了一些基础的知识以后，这些章节将提供mixin更高级的功能的信息。您可以按照任意顺序阅览这些章节。
+当您了解了一些基础的知识以后，这些章节将提供mixin更高级的功能的信息。
+
+您可以按照任意顺序阅览这些章节。
 <!--
 * [Advanced Mixin Usage - Callback Injectors](https://github.com/Akarin-project/Mixin-wiki/wiki/Advanced-Mixin-Usage---Callback-Injectors)
 * ~~[Advanced Mixin Usage - Capture Locals](https://github.com/Akarin-project/Mixin-wiki/wiki/Advanced-Mixin-Usage---Capture-Locals)~~ (Not done yet)
