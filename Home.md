@@ -85,5 +85,5 @@ These pages provide additional information and talk about the development and pr
 * ~~[Using the Mixin Annotation Processor](https://github.com/Akarin-project/Mixin-wiki/wiki/Using-the-Mixin-Annotation-Processor)~~ (Not done yet)
 -->
 * [Mixin Java 系统属性](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-%E7%B3%BB%E7%BB%9F%E5%B1%9E%E6%80%A7)
-* [Injection Point Reference](https://github.com/Akarin-project/Mixin-wiki/wiki/Injection-Point-Reference)
+* [注入点参考](https://github.com/Akarin-project/Mixin-wiki/wiki/%E6%B3%A8%E5%85%A5%E7%82%B9%E5%8F%82%E8%80%83)
 * ~~[Using the Mixin Annotation Processor](https://github.com/Akarin-project/Mixin-wiki/wiki/Using-the-Mixin-Annotation-Processor)~~ （官方并没有写完）
