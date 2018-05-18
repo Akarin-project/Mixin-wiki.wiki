@@ -1,2 +1,2 @@
-**当前页面的译者**　
-`moeKiwiSAMA`
+**参与本项目的译者**　
+`moeKiwiSAMA, Sotr`
