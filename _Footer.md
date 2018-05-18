@@ -1,1 +1,1 @@
-_当前页面的译者_  `moeKiwiSAMA`
+当前页面的译者  `moeKiwiSAMA`
