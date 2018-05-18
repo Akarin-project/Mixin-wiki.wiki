@@ -20,8 +20,8 @@ Reading these topics in order is designed to provide an overview of Mixin capabi
 -->
 
 * [Mixins 介绍 - 理解Mixins的结构](https://github.com/Akarin-project/Mixin-wiki/wiki/1.1-Mixins-%E4%BB%8B%E7%BB%8D-%E4%B9%8B-%E7%90%86%E8%A7%A3Mixins%E7%9A%84%E7%BB%93%E6%9E%84)
-* [Mixins 介绍 - Mixin的环境](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---The-Mixin-Environment)
-* [Mixins 介绍 - 在Mixins中混淆](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Obfuscation-and-Mixins)
+* [Mixins 介绍 - Mixin的环境](https://github.com/Akarin-project/Mixin-wiki/wiki/1.2-Mixins-%E4%BB%8B%E7%BB%8D-%E4%B9%8B-Mixins%E7%9A%84%E7%8E%AF%E5%A2%83)
+* [Mixins 介绍 - 在Mixins中混淆](https://github.com/Akarin-project/Mixin-wiki/wiki/1.3-Mixins-%E4%BB%8B%E7%BB%8D-%E4%B9%8B-%E6%B7%B7%E6%B7%86%E4%B8%8EMixins)
 * [Mixins 介绍 - 解决方法名冲突问题](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Resolving-Method-Signature-Conflicts)
 * [Mixins 介绍 - 重写方法](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Overwriting-Methods)
 
