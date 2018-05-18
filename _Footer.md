@@ -1,2 +1,1 @@
-***
-> 当前页面的译者：  `moeKiwiSAMA`
+当前页面的译者：  `moeKiwiSAMA`
