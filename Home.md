@@ -7,9 +7,9 @@
 <!--
 Reading these topics in order is designed to provide an overview of Mixin capabilities, starting with the basics and working up to more complex topics. It is recommended that you read all of these topics before starting to work with mixins.
 -->
-按照顺序阅览这些章节旨在给您提供Mixin的一些功能概述，先从基础开始，再阅览更复杂的章节。
+按照顺序阅览这些章节旨在给您提供 Mixin 的一些功能概述，先从基础开始，再阅览更复杂的章节。
 
-我建议您在开始使用mixin之前读完所有的章节。
+我建议您在开始使用 mixin 之前读完所有的章节。
 
 <!--
 * [Introduction to Mixins - Understanding Mixin Architecture](https://github.com/Akarin-project/Mixin-wiki/wiki/Introduction-to-Mixins---Understanding-Mixin-Architecture)
@@ -32,7 +32,7 @@ Reading these topics in order is designed to provide an overview of Mixin capabi
 <!--
 Once you know the basics, these topics provide information on more advanced mixin capabilities. You can read these topics in any order.
 -->
-当您了解了一些基础的知识以后，这些章节将提供mixin更高级的功能的信息。
+当您了解了一些基础的知识以后，这些章节将提供更高级的 mixin 的功能的信息。
 
 您可以按照任意顺序阅览这些章节。
 <!--
@@ -62,7 +62,7 @@ Once you know the basics, these topics provide information on more advanced mixi
 <!--
 These pages provide additional information and talk about the development and processes within the Mixin library itself, you should read these if you would like a deeper understanding of the "*why*" behind some of Mixin's design and architecture.
 -->
-这些文章提供了更多的信息，并且对于Mixin库本身的开发和处理进行了一些讨论，如果您想进一步地深入了解Mixin的设计和结构背后的"*为什么*"，您应该阅览这些内容。
+这些文章提供了更多的信息，并且对于 Mixin 库本身的开发和处理进行了一些讨论，如果您想进一步地深入了解 Mixin 的设计和结构背后的 *"为什么"* ，您应该阅览这些内容。
 <!--
 * [About Hierarchy Validation in Mixins](https://github.com/Akarin-project/Mixin-wiki/wiki/About-Hierarchy-Validation-in-Mixins)
 * [PSA: Forward Compatibility Features in Mixin](https://github.com/Akarin-project/Mixin-wiki/wiki/PSA-Forward-Compatibility-Features-in-Mixin)
@@ -80,7 +80,7 @@ These pages provide additional information and talk about the development and pr
 
 ### 参考页面
 <!--
-* [Mixin Java System Properties](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-System-Properties)
+* [Mixin Java 系统属性](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-%E7%B3%BB%E7%BB%9F%E5%B1%9E%E6%80%A7)
 * [Injection Point Reference](https://github.com/Akarin-project/Mixin-wiki/wiki/Injection-Point-Reference)
 * ~~[Using the Mixin Annotation Processor](https://github.com/Akarin-project/Mixin-wiki/wiki/Using-the-Mixin-Annotation-Processor)~~ (Not done yet)
 -->
