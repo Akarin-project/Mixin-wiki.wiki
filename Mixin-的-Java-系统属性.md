@@ -1,15 +1,15 @@
-The following table summaries the `Java System Properties` supported by Mixin to enable the various debugging and auditing features. Set any property to `true` to enable the option:
+本表格总结了 Mixin 所支持的 `Java 系统属性` ，它们能启用多种调试和检查功能。你可以设置任意属性为 `true` 来启用对应选项：
 
 <table width="100%">
   <thead>
     <tr>
-      <th>System Property</th><th>Description</th>
+      <th>系统属性</th><th>概述</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td valign="top"><code>mixin.debug</code></td>
-      <td valign="top">Enables <b>all</b> mixin debug options</td>
+      <td valign="top">启用 <b>所有</b> mixin 调试选项</td>
     </tr>
     <tr>
       <td valign="top"><code>mixin.debug.export</code></td>
