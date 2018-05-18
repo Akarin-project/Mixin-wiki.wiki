@@ -80,10 +80,10 @@ These pages provide additional information and talk about the development and pr
 
 ### 参考页面
 <!--
-* [Mixin Java 系统属性](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-%E7%B3%BB%E7%BB%9F%E5%B1%9E%E6%80%A7)
+* [Mixin Java System Properties](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-System-Properties)
 * [Injection Point Reference](https://github.com/Akarin-project/Mixin-wiki/wiki/Injection-Point-Reference)
 * ~~[Using the Mixin Annotation Processor](https://github.com/Akarin-project/Mixin-wiki/wiki/Using-the-Mixin-Annotation-Processor)~~ (Not done yet)
 -->
-* [Mixin Java System Properties](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-System-Properties)
+* [Mixin Java 系统属性](https://github.com/Akarin-project/Mixin-wiki/wiki/Mixin-Java-%E7%B3%BB%E7%BB%9F%E5%B1%9E%E6%80%A7)
 * [Injection Point Reference](https://github.com/Akarin-project/Mixin-wiki/wiki/Injection-Point-Reference)
 * ~~[Using the Mixin Annotation Processor](https://github.com/Akarin-project/Mixin-wiki/wiki/Using-the-Mixin-Annotation-Processor)~~ （官方并没有写完）
